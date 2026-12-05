@@ -17,7 +17,7 @@
   "dependencies": {
     "@ant-design/icons": "^5.6.1",
     "antd": "^6.4.4",
-    "next": "^15.3.0",
+    "next": "^15.5.29",
     "puppeteer-core": "^25.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
