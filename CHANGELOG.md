@@ -7,6 +7,9 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- Pull request checks (`.github/workflows/pr-checks.yml`): every PR to `main` runs `npm ci`, `npm audit --audit-level=high` (non-blocking until the open security updates land), `npm run build`, and a `docker build` without pushing
+
 ## [1.3.7] - 2026-10-14
 
 ### Changed
